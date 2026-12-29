@@ -1,5 +1,5 @@
 #!/bin/bash
-# Install and launch the Walt Disney World transportation planner.
+# Install Resort Route Finder.
 # Run this from the disney-transport-app directory.
 
 set -e

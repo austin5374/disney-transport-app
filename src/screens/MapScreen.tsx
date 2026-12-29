@@ -403,6 +403,8 @@ export default function MapScreen() {
           </Svg>
         </Animated.View>
 
+        <Text style={styles.simulated} pointerEvents="none">Simulated times</Text>
+
         {/* Zoom, and a way back when the map has been dragged off-screen */}
         <View style={styles.zoomStack}>
           <TouchableOpacity
@@ -459,7 +461,7 @@ export default function MapScreen() {
           >
             <View style={styles.sheet}>
               <View style={styles.sheetHeader}>
-                <Text style={styles.sheetTitle}>Lines</Text>
+                <Text style={styles.sheetTitle}>Lines, simulated status</Text>
                 <TouchableOpacity
                   onPress={() => setListOpen(false)}
                   accessibilityRole="button"
@@ -538,6 +540,13 @@ export default function MapScreen() {
 }
 
 const styles = StyleSheet.create({
+  simulated: {
+    ...Type.caption,
+    position: 'absolute',
+    top: Spacing.sm,
+    left: Spacing.md,
+    color: Colors.textSecondary,
+  },
   screen: {
     flex: 1,
     backgroundColor: Colors.sectionBg,

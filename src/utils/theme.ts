@@ -188,10 +188,11 @@ export const GroupTierColors: Record<'park' | 'water' | 'hub', { bg: string; tex
 export const groupBadgeColors = (group: string) => GroupTierColors[groupTier(group)];
 
 export const Brand = {
-  /** The banner on every screen. This is a fan project and carries no product
-   *  name of its own; the disclaimer on the About screen says whose network
-   *  it describes and that it is unofficial. */
-  title: 'Walt Disney World Transportation',
+  /** The app's own name. */
+  title: 'Resort Route Finder',
+  /** Shown on the first screen, the status board and About. The HTML splash in
+   *  public/index.html carries a copy. */
+  disclaimer: 'An independent project, not affiliated with Disney. Times are simulated, not live.',
   /** The one place a version number is written down. `package.json` is held
    *  in step by a test rather than by anyone remembering to edit both. */
   version: appConfig.expo.version,

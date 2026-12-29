@@ -11,14 +11,13 @@ interface BrandMarkProps {
 
 // A mark, not a sentence
 //
-// The banner used to render the string "Walt Disney World transportation" in
+// The banner used to render the name as a string in
 // the app's body font, left-aligned, in sentence case, wrapping onto two
 // lines inside the frame. A wordmark that reflows is not a wordmark, and a
 // brand set in the same face as the body copy is the fastest way to read as
 // generated.
 //
-// This is a fan project and cannot carry Disney's script logo, so it carries
-// its own: a beam-and-nose emblem beside a fixed two-line lockup that never
+// The app carries its own mark: a beam-and-nose emblem beside a fixed two-line lockup that never
 // wraps and never changes size with the content around it.
 function Emblem({ size, onDark }: { size: number; onDark: boolean }) {
   const plate = onDark ? Colors.textOnDark : Colors.primaryBlue;
@@ -52,7 +51,7 @@ export default function BrandMark({ onDark = true, size = 'lg' }: BrandMarkProps
     <View
       style={styles.row}
       accessibilityRole="header"
-      accessibilityLabel="Walt Disney World Transportation"
+      accessibilityLabel="Resort Route Finder"
     >
       <Emblem size={lg ? 46 : 34} onDark={onDark} />
       <View style={styles.text}>
@@ -60,14 +59,14 @@ export default function BrandMark({ onDark = true, size = 'lg' }: BrandMarkProps
           style={[styles.over, { color: fgSub, fontSize: lg ? 13 : 11 }]}
           numberOfLines={1}
         >
-          Walt Disney World
+          Resort
         </Text>
         <Text
           style={[styles.word, { color: fg, fontSize: lg ? 25 : 19, lineHeight: lg ? 29 : 23 }]}
           numberOfLines={1}
           adjustsFontSizeToFit
         >
-          Transportation
+          Route Finder
         </Text>
       </View>
     </View>

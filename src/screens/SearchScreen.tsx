@@ -62,7 +62,7 @@ export default function SearchScreen() {
 
     const out: { title: string; data: Row[] }[] = [];
     if (places.length) out.push({ title: 'Places', data: places });
-    if (lines.length) out.push({ title: 'Transportation', data: lines });
+    if (lines.length) out.push({ title: 'Transportation, simulated status', data: lines });
     return out;
   }, [query]);
 

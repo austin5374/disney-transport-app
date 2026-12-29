@@ -1,8 +1,10 @@
-# Walt Disney World Transportation
+# Resort Route Finder
 
-Pick where you are and where you're going, and it tells you how to get there on Disney transport: monorails, the Skyliner, boats and buses.
+Plans trips between the resorts and parks at Walt Disney World. Pick where you are and where you're going, and it tells you how to get there: monorails, the Skyliner, boats and buses.
 
-**Live demo: [disney-transport-app.vercel.app](https://disney-transport-app.vercel.app)**
+An independent project, not affiliated with Disney. Times are simulated, not live.
+
+**Live demo: [resort-route-finder.vercel.app](https://resort-route-finder.vercel.app)**
 
 Built with Expo and React Native in TypeScript, so the same code runs on iOS, Android and in a browser.
 
@@ -24,7 +26,7 @@ The Express beam is modeled the way it actually runs: one way into Magic Kingdom
 
 And when a monorail beam goes down, Disney puts a bus on its stops, so the planner will route you onto it. It competes on the same cost model as everything else, which sorts itself out nicely: a nine-minute stoppage is still worth waiting out and the beam keeps its place, while a forty-five minute one isn't, and the bus moves above it.
 
-There's also a status board for every line and a pannable map with live departures on it.
+There's also a status board for every line and a pannable map with simulated departures on it.
 
 ## Offline
 
@@ -120,7 +122,7 @@ All rights reserved, and the [LICENSE](LICENSE) file means it. The code is here 
 
 The route information is based on the real Walt Disney World transportation system. Everything about live service is simulated, as described above.
 
-This is a personal project, not affiliated with or endorsed by the Walt Disney Company. Park and resort names are used so you know what the app is talking about.
+An independent project, not affiliated with Disney. Times are simulated, not live. It is not endorsed by the Walt Disney Company. Park and resort names are used so you know what the app is talking about.
 
 ---
 

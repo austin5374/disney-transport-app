@@ -118,10 +118,10 @@ export default function RouteCard({ route, live, at, onPress }: RouteCardProps) 
                 style={[styles.badge, styles.badgeNeutral, styles.badgeTappable]}
                 onPress={() => setShowWhy(true)}
                 accessibilityRole="button"
-                accessibilityLabel={`Expected to start boarding at ${route.opensAt}. Why?`}
+                accessibilityLabel={`Expected to start boarding at ${route.opensAt}, simulated. Why?`}
               >
                 <Text style={[styles.badgeText, styles.badgeNeutralText]}>
-                  Expected to start boarding {route.opensAt}
+                  Expected to start boarding {route.opensAt}, simulated
                 </Text>
                 <Ionicons name="help-circle-outline" size={14} color={Colors.statusClosed} />
               </TouchableOpacity>
@@ -176,7 +176,7 @@ export default function RouteCard({ route, live, at, onPress }: RouteCardProps) 
         <InfoSheet
           visible={showWhy}
           title="Why the time moves"
-          message={`The Express beam runs one way in the morning, carrying guests into Magic Kingdom while that is where everyone is going. The return leg opens once the morning rush is through — around lunchtime, at a slightly different time each day depending on how the morning has gone. Today it is expected at about ${route.opensAt}.\n\nUntil then the Resort Monorail still gets you to the Ticket Center; it just goes the long way round the loop.`}
+          message={`The Express beam runs one way in the morning, carrying guests into Magic Kingdom while that is where everyone is going. The return leg opens once the morning rush is through — around lunchtime, at a slightly different time each day depending on how the morning has gone. In this app's simulation, today it is expected at about ${route.opensAt}.\n\nUntil then the Resort Monorail still gets you to the Ticket Center; it just goes the long way round the loop.`}
           onClose={() => setShowWhy(false)}
         />
       )}

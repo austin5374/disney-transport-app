@@ -5,7 +5,7 @@ import { RouteProp } from '@react-navigation/native';
 import * as Location from 'expo-location';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { RootStackParamList, Destination, ActiveFilters } from '../types';
-import { Colors, Type, Spacing, Radius, StatusColors } from '../utils/theme';
+import { Colors, Type, Spacing, Radius, StatusColors, Brand } from '../utils/theme';
 import { detectDestination } from '../utils/routing';
 import { DESTINATION_MAP } from '../data/destinations';
 import { TRANSIT_LINES } from '../data/lines';
@@ -218,7 +218,7 @@ export default function PlannerScreen({ navigation, route: navRoute }: Props) {
 
         {/* A disruption is the one thing worth interrupting the feed for. */}
         {advisories.length > 0 && (
-          <Section header="Service Advisories" flush>
+          <Section header="Simulated Advisories" flush>
             {advisories.slice(0, 3).map((line, i) => {
               const st = live[line.id];
               const sc = StatusColors[st.status];
@@ -278,7 +278,7 @@ export default function PlannerScreen({ navigation, route: navRoute }: Props) {
             <Text style={styles.promoTitle}>Transit Map</Text>
             <Text style={styles.promoText}>
               Every monorail beam, Skyliner line and boat route on one diagram, with
-              live service on each of them.
+              simulated service on each of them.
             </Text>
             <View style={styles.actionRow}>
               <PillButton label="Open Map" onPress={() => goToMap(navigation.getParent())} />
@@ -289,6 +289,8 @@ export default function PlannerScreen({ navigation, route: navRoute }: Props) {
             </View>
           </View>
         </View>
+
+        <Text style={styles.disclaimer}>{Brand.disclaimer}</Text>
       </ScrollView>
 
       <GetDirectionsSheet
@@ -414,6 +416,13 @@ const styles = StyleSheet.create({
   promoTitle: {
     ...Type.title,
     color: Colors.textPrimary,
+  },
+  disclaimer: {
+    ...Type.caption,
+    color: Colors.textSecondary,
+    textAlign: 'center',
+    paddingHorizontal: Spacing.lg,
+    paddingTop: Spacing.lg,
   },
   promoText: {
     ...Type.body,

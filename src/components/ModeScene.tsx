@@ -28,7 +28,7 @@ const H = 120;
 // app shipped with no imagery at all, which after the wordmark is the loudest
 // "generated" signal there is.
 //
-// These are drawn rather than photographed because a fan project cannot ship
+// These are drawn rather than photographed because this project cannot ship
 // Disney's photography, and stock pictures of a monorail would be worse than
 // an honest illustration. Every scene takes an `image` prop, so a real photo
 // library drops in later without touching a single call site.

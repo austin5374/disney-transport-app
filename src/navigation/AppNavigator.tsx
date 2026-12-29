@@ -98,7 +98,12 @@ function NewTripPlaceholder() {
 // path, and the OG tags that were already set up finally have distinct pages
 // to preview.
 const linking = {
-  prefixes: [Linking.createURL('/'), 'https://disney-transport-app.vercel.app'],
+  prefixes: [
+    Linking.createURL('/'),
+    'https://resort-route-finder.vercel.app',
+    // The old address, so links shared before the rename still open.
+    'https://disney-transport-app.vercel.app',
+  ],
   config: {
     screens: {
       Planner: {
