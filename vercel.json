@@ -2,6 +2,14 @@
   "installCommand": "npm install --legacy-peer-deps",
   "buildCommand": "npx expo export --platform web",
   "outputDirectory": "dist",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "disney-transport-app.vercel.app" }],
+      "destination": "https://resort-route-finder.vercel.app/:path*",
+      "permanent": false
+    }
+  ],
   "rewrites": [
     {
       "source": "/((?!_expo|assets|favicon\\.ico|manifest\\.json|sw\\.js|og-image\\.png|icon\\.png|adaptive-icon\\.png).*)",

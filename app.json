@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "Walt Disney World Transportation",
-    "slug": "disney-transport-app",
+    "name": "Resort Route Finder",
+    "slug": "resort-route-finder",
     "version": "3.2.0",
     "orientation": "portrait",
     "userInterfaceStyle": "light",
@@ -35,9 +35,9 @@
       "bundler": "metro",
       "output": "single",
       "favicon": "./assets/favicon.png",
-      "name": "Walt Disney World Transportation",
-      "shortName": "WDW Transport",
-      "description": "Plan a trip across Walt Disney World transportation: monorails, the Skyliner, boats, and buses. Routes ranked by total journey time, including the wait.",
+      "name": "Resort Route Finder",
+      "shortName": "Route Finder",
+      "description": "Plans trips between the resorts and parks at Walt Disney World: monorails, the Skyliner, boats, and buses. Routes ranked by total journey time, including the simulated wait.",
       "themeColor": "#0B79D0",
       "backgroundColor": "#0E5490"
     },

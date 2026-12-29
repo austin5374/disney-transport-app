@@ -34,7 +34,7 @@ function departureText(status: LineStatus, line: TransitLine): string {
 
 function departureLabel(status: LineStatus): string {
   if (status.status === 'closed') return 'Next Service';
-  return status.status === 'down' ? 'Return to Service' : 'Next Departure';
+  return status.status === 'down' ? 'Simulated Return' : 'Simulated Departure';
 }
 
 export default function StatusCard({ line, status }: StatusCardProps) {

@@ -82,11 +82,12 @@ export default function LiveArrival({ mode, from, to, compact, live, at }: LiveA
   // values derive from the wall clock, so there is nothing for a refresh tap
   // to re-roll.
   return (
-    <View style={styles.row} accessibilityRole="text" accessibilityLabel={label}>
+    <View style={styles.row} accessibilityRole="text" accessibilityLabel={status.status === 'closed' ? label : `${label}, simulated`}>
       <Animated.View style={[styles.dot, { opacity: pulseAnim, backgroundColor: color }]} />
       <Text style={[styles.text, compact && styles.textCompact, { color }]} numberOfLines={1}>
         {label}
       </Text>
+      {status.status !== 'closed' && <Text style={styles.simulated}>Simulated</Text>}
     </View>
   );
 }
@@ -106,6 +107,11 @@ const styles = StyleSheet.create({
   text: {
     ...Type.label,
     flexShrink: 1,
+  },
+  simulated: {
+    ...Type.caption,
+    color: Colors.textSecondary,
+    marginLeft: Spacing.sm,
   },
   textCompact: {
     ...Type.caption,

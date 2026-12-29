@@ -117,7 +117,7 @@ export default function DetailScreen({ navigation, route: navRoute }: Props) {
             "Transportation" is gone: the chips on the previous screen and the
             steps below both already say which vehicles this trip uses. */}
         <Section>
-          <StatBlock label="Total Journey" value={`${total} min`} last />
+          <StatBlock label={wait > 0 ? 'Total Journey, simulated wait' : 'Total Journey'} value={`${total} min`} last />
           <StatRow
             items={[
               { label: 'Wait', value: wait > 0 ? `${wait} min` : 'None' },

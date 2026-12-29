@@ -4,7 +4,7 @@ import {
 } from 'react-native';
 import { TRANSIT_LINES, LineGroup } from '../data/lines';
 import { useLiveStatus, refreshLiveStatus, getTemporaryBridges } from '../utils/liveStatus';
-import { Colors, Type, Spacing, Radius } from '../utils/theme';
+import { Colors, Type, Spacing, Radius, Brand } from '../utils/theme';
 import AppHeader from '../components/AppHeader';
 import StatusCard from '../components/StatusCard';
 import BusTimesPanel from '../components/BusTimesPanel';
@@ -116,7 +116,7 @@ export default function StatusScreen({ navigation }: { navigation: { goBack: () 
             control the engine does not have. */}
         <View style={styles.updatedRow}>
           <Text style={styles.updatedText}>
-            Updated {updated.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}
+            Simulated, updated {updated.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}
           </Text>
         </View>
 
@@ -167,10 +167,7 @@ export default function StatusScreen({ navigation }: { navigation: { goBack: () 
         )}
 
         <Section last>
-          <Text style={styles.footnote}>
-            Service levels, departure estimates, and crowd levels here are modeled, not live
-            operational data. Not affiliated with The Walt Disney Company.
-          </Text>
+          <Text style={styles.footnote}>{Brand.disclaimer}</Text>
         </Section>
       </ScrollView>
     </View>

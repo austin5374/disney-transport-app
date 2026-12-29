@@ -17,12 +17,12 @@ const FEATURES: { icon: keyof typeof Ionicons.glyphMap; title: string; body: str
   {
     icon: 'alert-circle-outline',
     title: 'Transportation Status',
-    body: 'Every monorail beam, Skyliner line, boat route, and bus group with its current service level, next departures, and crowding.',
+    body: 'Every monorail beam, Skyliner line, boat route, and bus group with its simulated service level, departures, and crowding.',
   },
   {
     icon: 'location-outline',
     title: 'Transit Map',
-    body: 'A pannable schematic of the monorail, Skyliner, and watercraft network, with live departures on the lines themselves. Select any line to highlight it and read its status.',
+    body: 'A pannable schematic of the monorail, Skyliner, and watercraft network, with simulated departures on the lines themselves. Select any line to highlight it and read its status.',
   },
   {
     icon: 'bookmark-outline',
@@ -74,9 +74,9 @@ export default function AboutScreen({ navigation }: Props) {
             signal at all. Add it to your home screen and it runs offline.
           </Text>
           <Text style={styles.body}>
-            This is an independent fan project. It is not affiliated with, endorsed by,
-            or sponsored by The Walt Disney Company. Park, resort, and attraction names are
-            trademarks of their respective owners and appear here for identification only.
+            {Brand.disclaimer} It is not endorsed or sponsored by The Walt Disney
+            Company. Park, resort, and attraction names are trademarks of their
+            respective owners and appear here for identification only.
           </Text>
         </Section>
 

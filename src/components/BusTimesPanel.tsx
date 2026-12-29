@@ -45,7 +45,7 @@ export default function BusTimesPanel() {
     <View style={styles.card}>
       <TouchableOpacity style={styles.resortRow} onPress={() => setPickerOpen(true)} activeOpacity={0.7}>
         <View style={{ flex: 1 }}>
-          <Text style={styles.resortLabel}>Bus times from</Text>
+          <Text style={styles.resortLabel}>Simulated bus times from</Text>
           <Text style={styles.resortName}>{resort.label}</Text>
         </View>
         <Ionicons name="chevron-expand-outline" size={18} color={Colors.textSecondary} />

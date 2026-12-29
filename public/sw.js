@@ -10,7 +10,7 @@
 // rather than being pinned behind a stale cache; everything else is
 // cache-first, since the bundle and font filenames carry content hashes.
 
-const CACHE = 'wdw-transport-v2';
+const CACHE = 'route-finder-v3';
 const SHELL = ['/', '/index.html', '/manifest.json'];
 
 self.addEventListener('install', event => {
