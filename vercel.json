@@ -7,7 +7,7 @@
       "source": "/:path*",
       "has": [{ "type": "host", "value": "disney-transport-app.vercel.app" }],
       "destination": "https://resort-route-finder.vercel.app/:path*",
-      "permanent": true
+      "permanent": false
     }
   ],
   "rewrites": [
